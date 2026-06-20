@@ -1,0 +1,12 @@
+[package]
+name = "workshop_scheduling"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "solver"
+path = "solver.rs"
+
+[dependencies]
+csv = "1.2"
+ordered-float = "3.3"
